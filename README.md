@@ -714,6 +714,12 @@ with a ⊥ b, a ⊥ c and two coprime opposite pairs is constant over any field 
 
 </details>
 
+#### External Lean verification
+
+[External cuboid results](EXTERNAL-CUBOID-RESULTS.md) links to checked Lean proofs for
+Conjecture E, the Eisenstein family point, the two-root question, and necessary edge
+bounds. These are external builds; the list below records in-tree status.
+
 #### What is still open
 
 
